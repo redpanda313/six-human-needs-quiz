@@ -1,0 +1,9 @@
+{
+  "name": "six-human-needs-quiz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/balance.mjs && node tests/patterns.mjs && node tests/language.mjs",
+    "serve": "python3 -m http.server 4173"
+  }
+}
